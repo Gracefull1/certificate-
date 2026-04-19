@@ -41,6 +41,5 @@
 - Support Gmail API (without Outlook)  
 
 ##  Author
-p gopi
+P Gopi
 
-Your Name  
